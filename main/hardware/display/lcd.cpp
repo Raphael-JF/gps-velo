@@ -25,7 +25,7 @@ Lcd::Lcd(i2c_master_bus_handle_t i2c_bus) {
   };
 }
 
-esp_err_t Lcd::write_to_pcf8574(uint8_t data) {
+esp_err_t Lcd::write_to_pcf8574(const hd44780_t* lcd, uint8_t data) {
   return i2c_master_transmit(
     pcf8574_handle_,
     &data,
