@@ -4,8 +4,7 @@
 namespace {
 }
 
-Qmc5883p::Qmc5883p(i2c_master_bus_handle_t i2c_bus)
-  : i2c_bus_(i2c_bus){
+Qmc5883p::Qmc5883p(i2c_master_bus_handle_t i2c_bus){
 }
 
 

@@ -27,7 +27,7 @@ void Application::run()
       bike_computer_.update_heading(heading);
     }
 
-    display_.show(bike_computer_.state());
+    // display_.show(bike_computer_.state());
 
     // Give other FreeRTOS tasks time to run.
     vTaskDelay(pdMS_TO_TICKS(100));
